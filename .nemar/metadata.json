@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset for publication \"Behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing\"",
+  "description": "BIDS-formatted EEG dataset accompanying a study of behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing. It includes 152 EEG recordings from 19 participants, collected during a frequency discrimination task and recorded with a Biosemi ActiveView system at 512 Hz. The dataset is a signal-identical BIDS conversion of the original DTU Data deposit.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveView system at a sampling rate of 512 Hz while participants performed a frequency discrimination task with vowel-like stimuli. Data were converted to BIDS without altering the signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Mats Daniel Rekswinkel": {
       "orcid": "0009-0003-3721-6155",
@@ -25,6 +30,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency discrimination"
+    },
+    {
+      "term": "hearing impairment"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "vowel-like stimuli"
+    },
+    {
+      "term": "cortical responses"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.11583/dtu.30868751",
@@ -47,14 +72,11 @@
       "funder_name": "William Demant Foundation"
     }
   ],
-  "title": "Dataset for publication \"Behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.32 GB (154 files)"
   ],
@@ -63,26 +85,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "BIDS-formatted EEG dataset accompanying a study of behavioral and cortical responses to frequency changes in vowel-like stimuli, recorded in listeners with normal and impaired hearing. It contains 152 EEG recordings from 19 participants during a frequency discrimination task, acquired with a Biosemi ActiveView system at 512 Hz. The data are a signal-identical BIDS conversion of the original DTU Data deposit.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveView system at a sampling rate of 512 Hz while participants performed a frequency discrimination task with vowel-like stimuli.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "frequency discrimination"
-    },
-    {
-      "term": "hearing impairment"
-    },
-    {
-      "term": "vowel-like stimuli"
-    },
-    {
-      "term": "auditory cortex"
-    }
-  ],
-  "source_hash": "af67705a633b9a89c0e3fcd9addd6c085bb2a9522eb3e8c640c12d569c20ee64"
+  "source_hash": "56c66589910d5ee566439dbf681c40f63acd92cb090cae0ad0f43bb482e3e7a3"
 }
