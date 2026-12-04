@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mats Daniel Rekswinkel": {
+      "orcid": "0009-0003-3721-6155",
+      "affiliations": [
+        {
+          "name": "Technical University of Denmark",
+          "identifier": "https://ror.org/04qtj9h94",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Abigail Anne Kressner": {},
+    "Jens Hjortkjær": {},
+    "Jaime Undurraga Lucero": {
+      "orcid": "0000-0002-8312-066X",
+      "affiliations": [
+        {
+          "name": "Macquarie University",
+          "identifier": "https://ror.org/01sf06y89",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.11583/dtu.30868751",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001110",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001110",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "William Demant Foundation"
+    }
+  ],
+  "title": "Dataset for publication \"Behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.32 GB (154 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "BIDS-formatted EEG dataset accompanying a study of behavioral and cortical responses to frequency changes in vowel-like stimuli, recorded in listeners with normal and impaired hearing. It contains 152 EEG recordings from 19 participants during a frequency discrimination task, acquired with a Biosemi ActiveView system at 512 Hz. The data are a signal-identical BIDS conversion of the original DTU Data deposit.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveView system at a sampling rate of 512 Hz while participants performed a frequency discrimination task with vowel-like stimuli.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency discrimination"
+    },
+    {
+      "term": "hearing impairment"
+    },
+    {
+      "term": "vowel-like stimuli"
+    },
+    {
+      "term": "auditory cortex"
+    }
+  ],
+  "source_hash": "af67705a633b9a89c0e3fcd9addd6c085bb2a9522eb3e8c640c12d569c20ee64"
+}
