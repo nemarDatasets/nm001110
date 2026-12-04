@@ -1,0 +1,29 @@
+{
+  "Duration": {
+    "LongName": "Trigger duration",
+    "Description": "Length from onset to end of trigger",
+    "Units": "s"
+  },
+  "trigger_code": {
+    "LongName": "trigger code",
+    "Description": "used for a particular condition"
+  },
+  "Frequencies_1": {
+    "LongName": "Frequencies_1",
+    "Description": "first set of frequencies"
+  },
+  "Frequencies_2": {
+    "LongName": "Frequencies_2",
+    "Description": "second set of frequencies"
+  },
+  "Amplitude_1": {
+    "LongName": "Amplitude_1",
+    "Description": "amplitudes of each frequency within first set of frequencies",
+    "Units": "dB SPL"
+  },
+  "Amplitude_2": {
+    "LongName": "Amplitude_2",
+    "Description": "amplitudes of each frequency within first set of frequencies",
+    "Units": "dB SPL"
+  }
+}

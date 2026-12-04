@@ -1,0 +1,35 @@
+{
+  "age": {
+    "Description": "participant age",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "sex of the participant as reported by the participant",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "handedness": {
+    "Description": "handedness of the participant as reported by the participant",
+    "Levels": {
+      "Left": "left",
+      "Right": "right"
+    }
+  },
+  "group": {
+    "Description": "experimental group the participant belonged to",
+    "Levels": {
+      "NH": "Normal hearing",
+      "HI": "Hearing impaired"
+    }
+  },
+  "threshold_u": {
+    "Description": "Behavioural frequency discrimination threshold for vowel u",
+    "Units": "Hz"
+  },
+  "threshold_i": {
+    "Description": "Behavioural frequency discrimination threshold for vowel i",
+    "Units": "Hz"
+  }
+}

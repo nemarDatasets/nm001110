@@ -1,0 +1,36 @@
+{
+  "InstitutionalDepartmentName": "Hearing Systems",
+  "Manufacturer": "Biosemi",
+  "ManufacturersModelName": "ActiveView",
+  "TaskDescription": "Passive experiment, the participants is not required to do anything",
+  "Instructions": "Be relax and quiet while you hear the sounds",
+  "EEGReference": "ADC reference",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 50,
+  "CapManufacturer": "None",
+  "CapManufacturersModelName": "None",
+  "EEGChannelCount": 76,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "RecordingDuration": 327.0,
+  "RecordingType": "continuous",
+  "EEGGround": "CMS and DRL electrodes placed in a 64 channels cap layout",
+  "EEGPlacementScheme": "10-20 system",
+  "HardwareFilters": {
+    "ADC filters": {
+      "high-pass": {
+        "cutoff": "DC"
+      },
+      "low-pass": {
+        "cutoff": "3334 Hz",
+        "order": "5th order Bessel"
+      }
+    }
+  },
+  "SubjectArtefactDescription": "n/a",
+  "SoftwareFilters": "n/a",
+  "TaskName": "frequencyDiscrimination"
+}

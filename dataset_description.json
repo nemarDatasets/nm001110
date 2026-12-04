@@ -1,0 +1,30 @@
+{
+  "Name": "Dataset for publication \"Behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Mats Daniel Rekswinkel",
+    "Abigail Anne Kressner",
+    "Jens Hjortkjær",
+    "Jaime Undurraga Lucero"
+  ],
+  "HowToAcknowledge": "Please site the references provided in this document",
+  "Funding": [
+    "William Demant Foundation"
+  ],
+  "EthicsApprovals": [
+    "Science-Ethics Committee for the Capital Region of Denmark (H-1-2013-138)"
+  ],
+  "ReferencesAndLinks": [
+    "Mats Rekswinke, Abigail Anne Kressner, Jens Hjortkjae and Jaime A. Undurraga. “Behavioral and cortical responses to frequency changes in vowel-like stimuli in listeners with normal and impaired hearing” Ear and Hearing, Submitted",
+    "https://data.dtu.dk/articles/dataset/Dataset_for_publication_Behavioral_and_cortical_responses_to_frequency_changes_in_vowel-like_stimuli_in_listeners_with_normal_and_impaired_hearing_/30868751/1"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.11583/dtu.30868751",
+      "URL": "https://data.dtu.dk/articles/dataset/Dataset_for_publication_Behavioral_and_cortical_responses_to_frequency_changes_in_vowel-like_stimuli_in_listeners_with_normal_and_impaired_hearing_/30868751/1"
+    }
+  ],
+  "Version": "1.0.0"
+}
