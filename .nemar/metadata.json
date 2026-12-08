@@ -6,6 +6,23 @@
   "methods_description": "EEG was recorded with a Biosemi ActiveView system at a sampling rate of 512 Hz while participants performed a frequency discrimination task with vowel-like stimuli. The recordings were converted to BIDS without altering the signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "5.3 GB (154 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "56c66589910d5ee566439dbf681c40f63acd92cb090cae0ad0f43bb482e3e7a3",
   "authors": {
     "Mats Daniel Rekswinkel": {
       "orcid": "0009-0003-3721-6155",
@@ -71,22 +88,5 @@
     {
       "funder_name": "William Demant Foundation"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "5.32 GB (154 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "56c66589910d5ee566439dbf681c40f63acd92cb090cae0ad0f43bb482e3e7a3"
+  ]
 }
